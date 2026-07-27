@@ -1,0 +1,426 @@
+{
+  "common": {
+    "appName": "SOMTECH",
+    "dashboard": "Dashboard",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "new": "New",
+    "confirm": "Confirm",
+    "close": "Close",
+    "view": "View",
+    "search": "Search",
+    "signOut": "Sign out",
+    "loading": "Loading…",
+    "noRecords": "No records match your filters.",
+    "noRecordsYet": "No records yet.",
+    "saving": "Saving…",
+    "deleteConfirm": "Delete this record?",
+    "actions": "Actions",
+    "status": "Status",
+    "name": "Name",
+    "date": "Date",
+    "amount": "Amount",
+    "partner": "Partner",
+    "total": "Total",
+    "from": "From",
+    "to": "To",
+    "period": "Period",
+    "planned": "Planned",
+    "actual": "Actual",
+    "variance": "Variance",
+    "account": "Account",
+    "setup": "Setup",
+    "allowReconciliation": "Allow reconciliation",
+    "closeModal": "Close",
+    "accounting": "Accounting",
+    "reports": "Reports"
+  },
+  "language": {
+    "en": "English",
+    "ar": "العربية",
+    "switchLabel": "Language"
+  },
+  "auth": {
+    "loginTitle": "SOMTECH Login",
+    "loginSubtitle": "Sales · Purchase · Accounting",
+    "username": "Username",
+    "password": "Password",
+    "signIn": "Sign in",
+    "signingIn": "Signing in…",
+    "loginFailed": "Login failed",
+    "defaultHint": "Default admin: admin / admin123"
+  },
+  "sections": {
+    "sales": "Sales",
+    "purchase": "Purchase",
+    "accounting": "Accounting",
+    "reporting": "Reporting",
+    "bankCash": "Bank & Cash",
+    "inventory": "Inventory",
+    "management": "Management",
+    "configuration": "Configuration"
+  },
+  "hubs": {
+    "operations": "Operations",
+    "reports": "Reports",
+    "bankCash": "Bank & Cash",
+    "periodEnd": "Period end"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "saleOrders": "Sale Orders",
+    "customerInvoices": "Customer Invoices",
+    "creditNotes": "Credit Notes",
+    "customers": "Customers",
+    "purchaseOrders": "Purchase Orders",
+    "vendorBills": "Vendor Bills",
+    "vendorCreditNotes": "Vendor Credit Notes",
+    "vendors": "Vendors",
+    "accountingOverview": "Accounting Overview",
+    "journalEntries": "Journal Entries",
+    "journalItems": "Journal Items",
+    "chartOfAccounts": "Chart of Accounts",
+    "journals": "Journals",
+    "reconcile": "Reconcile",
+    "cheatSheet": "Cheat Sheet",
+    "allReports": "All Reports",
+    "balanceSheet": "Balance Sheet",
+    "profitLoss": "Profit & Loss",
+    "trialBalance": "Trial Balance",
+    "generalLedger": "General Ledger",
+    "agedReceivable": "Aged Receivable",
+    "agedPayable": "Aged Payable",
+    "taxReturn": "Tax Return",
+    "budgetVsActual": "Budget vs Actual",
+    "cashFlow": "Cash Flow Statement",
+    "executiveSummary": "Executive Summary",
+    "partnerLedger": "Partner Ledger",
+    "journalAudit": "Journal Audit",
+    "analyticReport": "Analytic Report",
+    "deferredRevenue": "Deferred Revenue",
+    "deferredExpense": "Deferred Expense",
+    "depreciationSchedule": "Depreciation Schedule",
+    "invoiceAnalysis": "Invoice Analysis",
+    "auditTrail": "Audit Trail",
+    "bankReconciliation": "Bank Reconciliation",
+    "customerPayments": "Customer Payments",
+    "vendorPayments": "Vendor Payments",
+    "batchPayments": "Batch Payments",
+    "automaticTransfers": "Automatic Transfers",
+    "stockOnHand": "Stock on Hand",
+    "fixedAssets": "Fixed Assets",
+    "budgets": "Budgets",
+    "analyticAccounts": "Analytic Accounts",
+    "analyticItems": "Analytic Items",
+    "deferredSchedules": "Deferred Schedules",
+    "yearEndClosing": "Year-End Closing",
+    "fiscalPeriods": "Fiscal Periods",
+    "lockDates": "Lock Dates",
+    "settings": "Settings",
+    "products": "Products",
+    "partners": "Partners",
+    "unitsOfMeasure": "Units of Measure",
+    "taxes": "Taxes"
+  },
+  "states": {
+    "DRAFT": "Draft",
+    "CONFIRMED": "Confirmed",
+    "DONE": "Done",
+    "CANCELLED": "Cancelled",
+    "POSTED": "Posted",
+    "PAID": "Paid",
+    "OPEN": "Open",
+    "CLOSED": "Closed",
+    "RUNNING": "Running"
+  },
+  "pages": {
+    "dashboard": {
+      "title": "Dashboard",
+      "subtitle": "Overview of your ERP activity"
+    },
+    "sales": {
+      "title": "Sale Orders",
+      "subtitle": "Quotations and confirmed sales",
+      "newOrder": "New Sale Order"
+    },
+    "salesInvoices": {
+      "title": "Customer Invoices",
+      "subtitle": "Odoo-style customer invoices"
+    },
+    "salesCreditNotes": {
+      "title": "Credit Notes",
+      "subtitle": "Reverse customer invoices and issue refunds"
+    },
+    "purchase": {
+      "title": "Purchase Orders",
+      "subtitle": "Requests for quotation and confirmed purchases",
+      "newOrder": "New Purchase Order"
+    },
+    "purchaseBills": {
+      "title": "Vendor Bills",
+      "subtitle": "Odoo-style vendor bills"
+    },
+    "purchaseCreditNotes": {
+      "title": "Vendor Credit Notes",
+      "subtitle": "Reverse vendor bills and register refunds"
+    },
+    "customers": {
+      "title": "Customers",
+      "subtitle": "Customer contacts and companies"
+    },
+    "vendors": {
+      "title": "Vendors",
+      "subtitle": "Vendor contacts and companies"
+    },
+    "partners": {
+      "title": "Partners",
+      "subtitle": "Customers and vendors"
+    },
+    "products": {
+      "title": "Products",
+      "subtitle": "Goods and services"
+    },
+    "inventory": {
+      "title": "Inventory",
+      "subtitle": "Stock on hand — COGS posts on customer invoice (Odoo valuation)"
+    },
+    "taxes": {
+      "title": "Taxes",
+      "subtitle": "Sales and purchase taxes"
+    },
+    "uom": {
+      "title": "Units of Measure",
+      "subtitle": "Units used on products and documents"
+    },
+    "accountingDashboard": {
+      "title": "Accounting",
+      "subtitle": "Overview, onboarding and quick access to your books",
+      "cards": {
+        "invoicesToCollect": "Customer Invoices to Collect",
+        "billsToPay": "Vendor Bills to Pay",
+        "journalEntries": "Journal Entries",
+        "allReports": "All Reports",
+        "reportsValue": "Reports",
+        "openCount": "{count} open",
+        "allTime": "all time",
+        "financialStatements": "financial statements"
+      },
+      "recentJournalEntries": "Recent Journal Entries",
+      "viewAll": "View all",
+      "noJournalEntries": "No journal entries yet."
+    },
+    "journalEntries": {
+      "title": "Journal Entries",
+      "subtitle": "Double-entry postings from invoices, bills, payments and manual entries",
+      "manualEntry": "Manual Journal Entry"
+    },
+    "journalItems": {
+      "title": "Journal Items",
+      "subtitle": "All posted journal lines"
+    },
+    "accounts": {
+      "title": "Chart of Accounts",
+      "subtitle": "Configure accounts — code, type, reconciliation, default taxes, and groups (Odoo 19)",
+      "openingBalance": "Set Opening Balance"
+    },
+    "journals": {
+      "title": "Journals",
+      "subtitle": "Sales, purchase, bank and general journals"
+    },
+    "reconcile": {
+      "title": "Reconcile",
+      "subtitle": "Match debit and credit journal items (AR/AP)"
+    },
+    "cheatSheet": {
+      "title": "Accounting Cheat Sheet",
+      "subtitle": "Odoo double-entry patterns implemented in this ERP"
+    },
+    "reportsHub": {
+      "title": "Financial Reports",
+      "subtitle": "Odoo 19 reporting — statements, audit, partner, and management"
+    },
+    "balanceSheet": {
+      "title": "Balance Sheet",
+      "subtitle": "Assets = Liabilities + Equity (Odoo cheat sheet)"
+    },
+    "profitLoss": {
+      "title": "Profit & Loss",
+      "subtitle": "Income minus expenses over all posted journal entries"
+    },
+    "cashFlow": {
+      "title": "Cash Flow Statement",
+      "subtitle": "Operating, investing and financing cash movements"
+    },
+    "executiveSummary": {
+      "title": "Executive Summary",
+      "subtitle": "Liquidity, profitability and position KPIs"
+    },
+    "trialBalance": {
+      "title": "Trial Balance",
+      "subtitle": "Debit and credit totals per account (Odoo 19)"
+    },
+    "generalLedger": {
+      "title": "General Ledger",
+      "subtitle": "Journal items with running balance"
+    },
+    "journalAudit": {
+      "title": "Journal Audit",
+      "subtitle": "Posted journal entries grouped by journal"
+    },
+    "partnerLedger": {
+      "title": "Partner Ledger",
+      "subtitle": "Posted journal items by partner"
+    },
+    "agedReceivable": {
+      "title": "Aged Receivable",
+      "subtitle": "Outstanding documents by aging bucket"
+    },
+    "agedPayable": {
+      "title": "Aged Payable",
+      "subtitle": "Outstanding vendor bills by aging bucket"
+    },
+    "taxReturn": {
+      "title": "Tax Return (VAT)",
+      "subtitle": "Tax receivable and payable balances"
+    },
+    "analyticReport": {
+      "title": "Analytic Report",
+      "subtitle": "Amounts by analytic account"
+    },
+    "deferredRevenue": {
+      "title": "Deferred Revenue",
+      "subtitle": "Revenue recognition schedules"
+    },
+    "deferredExpense": {
+      "title": "Deferred Expense",
+      "subtitle": "Expense recognition schedules"
+    },
+    "depreciationSchedule": {
+      "title": "Depreciation Schedule",
+      "subtitle": "Fixed assets purchase, depreciation and book value"
+    },
+    "invoiceAnalysis": {
+      "title": "Invoice Analysis",
+      "subtitle": "Customer and vendor document aggregates"
+    },
+    "auditTrail": {
+      "title": "Audit Trail",
+      "subtitle": "Recent system audit events"
+    },
+    "budgetVsActual": {
+      "title": "Budget vs Actual",
+      "subtitle": "Planned amounts vs posted GL activity for budget period",
+      "noBudget": "No budget found. Create one under Budgets."
+    },
+    "bankReconciliation": {
+      "title": "Bank Reconciliation",
+      "subtitle": "Import statements and match journal items (Odoo 19)"
+    },
+    "payments": {
+      "title": "Payments",
+      "subtitleInbound": "Customer receipts",
+      "subtitleOutbound": "Vendor payments",
+      "subtitleAll": "Customer receipts and vendor payments"
+    },
+    "batchPayments": {
+      "title": "Batch Payments",
+      "subtitle": "Group vendor/customer payments (Odoo 19)"
+    },
+    "transfers": {
+      "title": "Automatic Transfers",
+      "subtitle": "Move amounts between accounts"
+    },
+    "assets": {
+      "title": "Assets",
+      "subtitle": "Fixed assets and depreciation (Odoo-style)"
+    },
+    "budgets": {
+      "title": "Budgets",
+      "subtitle": "Planned amounts by account",
+      "newBudget": "New Budget",
+      "editBudget": "Edit Budget",
+      "budgetLine": "Budget line",
+      "noBudgets": "No budgets yet."
+    },
+    "analyticAccounts": {
+      "title": "Analytic Accounts",
+      "subtitle": "Cost centers and projects"
+    },
+    "analyticItems": {
+      "title": "Analytic Items",
+      "subtitle": "Analytic distribution on journal lines"
+    },
+    "deferred": {
+      "title": "Deferred Revenue / Expenses",
+      "subtitle": "Recognition schedules (Odoo 19)"
+    },
+    "yearEnd": {
+      "title": "Year-End Closing",
+      "subtitle": "Close P&L to retained earnings (Odoo 19)"
+    },
+    "fiscalPeriods": {
+      "title": "Accounting Periods",
+      "subtitle": "Fiscal year settings and monthly period close (CFO controls)"
+    },
+    "lockDates": {
+      "title": "Lock Dates",
+      "subtitle": "Prevent posting entries on or before locked periods"
+    },
+    "settingsCompany": {
+      "title": "Company Data",
+      "subtitle": "Details shown on invoices and accounting documents",
+      "localizationTitle": "Fiscal Localization",
+      "localizationHint": "Install a country package before posting journal entries. Saudi Arabia sets SAR, VAT 15%, and fiscal positions.",
+      "package": "Package",
+      "currency": "Company currency",
+      "applyPackage": "Apply package",
+      "applying": "Applying...",
+      "companyName": "Company Name",
+      "street": "Street",
+      "district": "District",
+      "buildingNumber": "Building Number",
+      "plotId": "Plot Identification",
+      "city": "City",
+      "zip": "ZIP",
+      "country": "Country",
+      "vat": "Tax ID / VAT",
+      "crn": "Commercial Registration (CRN)",
+      "idScheme": "Identification Scheme",
+      "phone": "Phone",
+      "email": "Email",
+      "website": "Website",
+      "save": "Save Company Data",
+      "saving": "Saving..."
+    },
+    "settingsDocumentLayout": {
+      "title": "Documents Layout",
+      "subtitle": "Customize invoice layout: logo, color, footer and terms link"
+    },
+    "dangerZone": {
+      "title": "Reset test data",
+      "subtitle": "Delete ERP data for a clean test environment. Admin only.",
+      "subtitleUnavailable": "Test data reset is unavailable",
+      "subtitleAdminOnly": "Only users with the ADMIN role can delete test data."
+    },
+    "settings": {
+      "title": "Settings",
+      "subtitle": "Configuration and company preferences"
+    }
+  },
+  "settingsSections": {
+    "getStarted": "Get started",
+    "invoicing": "Invoicing",
+    "bank": "Bank",
+    "onlinePayment": "Online Payment",
+    "analyticAccounting": "Analytic Accounting"
+  },
+  "search": {
+    "placeholder": "Search…",
+    "filters": "Filters",
+    "groupBy": "Group by",
+    "addFilter": "Add filter",
+    "clearFilters": "Clear filters"
+  }
+}

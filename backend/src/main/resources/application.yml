@@ -1,0 +1,54 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: erp-backend
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/erp}
+    username: ${SPRING_DATASOURCE_USERNAME:erp}
+    password: ${SPRING_DATASOURCE_PASSWORD:erp}
+  data:
+    redis:
+      host: ${SPRING_DATA_REDIS_HOST:localhost}
+      port: ${SPRING_DATA_REDIS_PORT:6379}
+      timeout: 2s
+      repositories:
+        enabled: false
+  cache:
+    type: redis
+    redis:
+      time-to-live: 30m
+      cache-null-values: false
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        "[format_sql]": false
+    show-sql: false
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+  jackson:
+    use-jackson2-defaults: true
+  http:
+    converters:
+      preferred-json-mapper: jackson2
+
+erp:
+  jwt:
+    secret: ${ERP_JWT_SECRET:local-dev-secret-please-change-this-to-a-long-random-value}
+    expiration-ms: ${ERP_JWT_EXPIRATION_MS:86400000}
+  admin:
+    username: ${ERP_ADMIN_USERNAME:admin}
+    password: ${ERP_ADMIN_PASSWORD:admin123}
+  dev:
+    reset-enabled: ${ERP_DEV_RESET_ENABLED:false}
+    test-users: ${ERP_DEV_TEST_USERS:false}
+
+logging:
+  level:
+    "[org.springframework.security]": INFO
+    "[org.springframework.cache]": INFO

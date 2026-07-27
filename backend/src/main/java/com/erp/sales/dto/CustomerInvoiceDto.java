@@ -1,0 +1,48 @@
+package com.erp.sales.dto;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+import java.util.List;
+
+public record CustomerInvoiceDto(
+        Long id,
+        String name,
+        Long saleOrderId,
+        Long partnerId,
+        String partnerName,
+        LocalDate invoiceDate,
+        LocalDate dueDate,
+        String narration,
+        String customerReference,
+        String salesperson,
+        String salesTeam,
+        String recipientBank,
+        String paymentReference,
+        LocalDate deliveryDate,
+        String campaign,
+        String medium,
+        String source,
+        String companyName,
+        String incoterm,
+        String incotermLocation,
+        Long fiscalPositionId,
+        String fiscalPositionName,
+        String inalterabilityHash,
+        String zatcaQrBase64,
+        String paymentMethod,
+        String autoPost,
+        Boolean reviewed,
+        String state,
+        BigDecimal amountUntaxed,
+        BigDecimal amountTax,
+        BigDecimal amountTotal,
+        Long journalEntryId,
+        String documentType,
+        Long reversedInvoiceId,
+        String reversedInvoiceName,
+        Long paymentTermId,
+        String paymentTermName,
+        Long currencyId,
+        String currencyCode,
+        List<SaleLineDto> lines
+) {}

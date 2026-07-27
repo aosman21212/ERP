@@ -1,0 +1,42 @@
+package com.erp.sales.dto;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.List;
+
+public record SaleOrderDto(
+        Long id,
+        String name,
+        Long partnerId,
+        String partnerName,
+        LocalDate orderDate,
+        String state,
+        BigDecimal amountUntaxed,
+        BigDecimal amountTax,
+        BigDecimal amountTotal,
+        String salesperson,
+        String salesTeam,
+        String companyName,
+        Boolean onlineSignature,
+        Boolean onlinePayment,
+        String customerReference,
+        String tags,
+        Long fiscalPositionId,
+        String fiscalPositionName,
+        Long analyticAccountId,
+        String analyticAccountName,
+        String sourceDocument,
+        String opportunity,
+        String campaign,
+        String medium,
+        String source,
+        LocalDate subscriptionStartDate,
+        String incoterm,
+        String incotermLocation,
+        String shippingPolicy,
+        LocalDateTime deliveryDate,
+        String notes,
+        List<SaleLineDto> lines,
+        List<SaleOptionalLineDto> optionalLines
+) {}

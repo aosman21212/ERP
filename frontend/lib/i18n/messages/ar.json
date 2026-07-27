@@ -1,0 +1,426 @@
+{
+  "common": {
+    "appName": "SOMTECH",
+    "dashboard": "لوحة التحكم",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "new": "جديد",
+    "confirm": "تأكيد",
+    "close": "إغلاق",
+    "view": "عرض",
+    "search": "بحث",
+    "signOut": "تسجيل الخروج",
+    "loading": "جاري التحميل…",
+    "noRecords": "لا توجد سجلات تطابق عوامل التصفية.",
+    "noRecordsYet": "لا توجد سجلات بعد.",
+    "saving": "جاري الحفظ…",
+    "deleteConfirm": "حذف هذا السجل؟",
+    "actions": "إجراءات",
+    "status": "الحالة",
+    "name": "الاسم",
+    "date": "التاريخ",
+    "amount": "المبلغ",
+    "partner": "الشريك",
+    "total": "الإجمالي",
+    "from": "من",
+    "to": "إلى",
+    "period": "الفترة",
+    "planned": "المخطط",
+    "actual": "الفعلي",
+    "variance": "الانحراف",
+    "account": "الحساب",
+    "setup": "إعداد",
+    "allowReconciliation": "السماح بالتسوية",
+    "closeModal": "إغلاق",
+    "accounting": "المحاسبة",
+    "reports": "التقارير"
+  },
+  "language": {
+    "en": "English",
+    "ar": "العربية",
+    "switchLabel": "اللغة"
+  },
+  "auth": {
+    "loginTitle": "تسجيل الدخول SOMTECH",
+    "loginSubtitle": "المبيعات · المشتريات · المحاسبة",
+    "username": "اسم المستخدم",
+    "password": "كلمة المرور",
+    "signIn": "دخول",
+    "signingIn": "جاري الدخول…",
+    "loginFailed": "فشل تسجيل الدخول",
+    "defaultHint": "المسؤول الافتراضي: admin / admin123"
+  },
+  "sections": {
+    "sales": "المبيعات",
+    "purchase": "المشتريات",
+    "accounting": "المحاسبة",
+    "reporting": "التقارير",
+    "bankCash": "البنوك والنقد",
+    "inventory": "المخزون",
+    "management": "الإدارة",
+    "configuration": "الإعدادات"
+  },
+  "hubs": {
+    "operations": "العمليات",
+    "reports": "التقارير",
+    "bankCash": "البنوك والنقد",
+    "periodEnd": "إغلاق الفترة"
+  },
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "saleOrders": "أوامر البيع",
+    "customerInvoices": "فواتير العملاء",
+    "creditNotes": "إشعارات دائن",
+    "customers": "العملاء",
+    "purchaseOrders": "أوامر الشراء",
+    "vendorBills": "فواتير الموردين",
+    "vendorCreditNotes": "إشعارات دائن المورد",
+    "vendors": "الموردون",
+    "accountingOverview": "نظرة المحاسبة",
+    "journalEntries": "قيود اليومية",
+    "journalItems": "بنود اليومية",
+    "chartOfAccounts": "دليل الحسابات",
+    "journals": "دفاتر اليومية",
+    "reconcile": "تسوية",
+    "cheatSheet": "مرجع القيود",
+    "allReports": "كل التقارير",
+    "balanceSheet": "الميزانية العمومية",
+    "profitLoss": "الأرباح والخسائر",
+    "trialBalance": "ميزان المراجعة",
+    "generalLedger": "دفتر الأستاذ",
+    "agedReceivable": "أعمار الذمم المدينة",
+    "agedPayable": "أعمار الذمم الدائنة",
+    "taxReturn": "الإقرار الضريبي",
+    "budgetVsActual": "الموازنة مقابل الفعلي",
+    "cashFlow": "قائمة التدفقات النقدية",
+    "executiveSummary": "الملخص التنفيذي",
+    "partnerLedger": "دفتر الشريك",
+    "journalAudit": "مراجعة اليومية",
+    "analyticReport": "التقرير التحليلي",
+    "deferredRevenue": "الإيرادات المؤجلة",
+    "deferredExpense": "المصروفات المؤجلة",
+    "depreciationSchedule": "جدول الإهلاك",
+    "invoiceAnalysis": "تحليل الفواتير",
+    "auditTrail": "مسار التدقيق",
+    "bankReconciliation": "تسوية البنك",
+    "customerPayments": "مدفوعات العملاء",
+    "vendorPayments": "مدفوعات الموردين",
+    "batchPayments": "المدفوعات المجمعة",
+    "automaticTransfers": "تحويلات تلقائية",
+    "stockOnHand": "المخزون المتاح",
+    "fixedAssets": "الأصول الثابتة",
+    "budgets": "الموازنات",
+    "analyticAccounts": "الحسابات التحليلية",
+    "analyticItems": "البنود التحليلية",
+    "deferredSchedules": "جداول التأجيل",
+    "yearEndClosing": "إغلاق نهاية السنة",
+    "fiscalPeriods": "الفترات المحاسبية",
+    "lockDates": "تواريخ الإقفال",
+    "settings": "الإعدادات",
+    "products": "المنتجات",
+    "partners": "الشركاء",
+    "unitsOfMeasure": "وحدات القياس",
+    "taxes": "الضرائب"
+  },
+  "states": {
+    "DRAFT": "مسودة",
+    "CONFIRMED": "مؤكد",
+    "DONE": "منجز",
+    "CANCELLED": "ملغى",
+    "POSTED": "مرحّل",
+    "PAID": "مدفوع",
+    "OPEN": "مفتوح",
+    "CLOSED": "مغلق",
+    "RUNNING": "قيد التشغيل"
+  },
+  "pages": {
+    "dashboard": {
+      "title": "لوحة التحكم",
+      "subtitle": "نظرة عامة على نشاط ERP"
+    },
+    "sales": {
+      "title": "أوامر البيع",
+      "subtitle": "عروض الأسعار والمبيعات المؤكدة",
+      "newOrder": "أمر بيع جديد"
+    },
+    "salesInvoices": {
+      "title": "فواتير العملاء",
+      "subtitle": "فواتير العملاء (Odoo)"
+    },
+    "salesCreditNotes": {
+      "title": "إشعارات دائن",
+      "subtitle": "عكس فواتير العملاء وإصدار المبالغ المستردة"
+    },
+    "purchase": {
+      "title": "أوامر الشراء",
+      "subtitle": "طلبات عروض الأسعار والمشتريات المؤكدة",
+      "newOrder": "أمر شراء جديد"
+    },
+    "purchaseBills": {
+      "title": "فواتير الموردين",
+      "subtitle": "فواتير الموردين (Odoo)"
+    },
+    "purchaseCreditNotes": {
+      "title": "إشعارات دائن المورد",
+      "subtitle": "عكس فواتير الموردين وتسجيل المبالغ المستردة"
+    },
+    "customers": {
+      "title": "العملاء",
+      "subtitle": "جهات اتصال وشركات العملاء"
+    },
+    "vendors": {
+      "title": "الموردون",
+      "subtitle": "جهات اتصال وشركات الموردين"
+    },
+    "partners": {
+      "title": "الشركاء",
+      "subtitle": "العملاء والموردون"
+    },
+    "products": {
+      "title": "المنتجات",
+      "subtitle": "السلع والخدمات"
+    },
+    "inventory": {
+      "title": "المخزون",
+      "subtitle": "المخزون المتاح — يُرحّل COGS عند فاتورة العميل"
+    },
+    "taxes": {
+      "title": "الضرائب",
+      "subtitle": "ضرائب المبيعات والمشتريات"
+    },
+    "uom": {
+      "title": "وحدات القياس",
+      "subtitle": "الوحدات المستخدمة في المنتجات والمستندات"
+    },
+    "accountingDashboard": {
+      "title": "المحاسبة",
+      "subtitle": "نظرة عامة وإعداد سريع للدفاتر",
+      "cards": {
+        "invoicesToCollect": "فواتير العملاء للتحصيل",
+        "billsToPay": "فواتير الموردين للدفع",
+        "journalEntries": "قيود اليومية",
+        "allReports": "جميع التقارير",
+        "reportsValue": "التقارير",
+        "openCount": "{count} مفتوحة",
+        "allTime": "كل الوقت",
+        "financialStatements": "القوائم المالية"
+      },
+      "recentJournalEntries": "أحدث قيود اليومية",
+      "viewAll": "عرض الكل",
+      "noJournalEntries": "لا توجد قيود يومية بعد."
+    },
+    "journalEntries": {
+      "title": "قيود اليومية",
+      "subtitle": "قيود مزدوجة من الفواتير والمدفوعات والقيود اليدوية",
+      "manualEntry": "قيد يومية يدوي"
+    },
+    "journalItems": {
+      "title": "بنود اليومية",
+      "subtitle": "جميع بنود اليومية المرحّلة"
+    },
+    "accounts": {
+      "title": "دليل الحسابات",
+      "subtitle": "إعداد الحسابات — الرمز، النوع، التسوية، الضرائب والمجموعات",
+      "openingBalance": "تعيين الرصيد الافتتاحي"
+    },
+    "journals": {
+      "title": "دفاتر اليومية",
+      "subtitle": "دفاتر المبيعات والمشتريات والبنك والعام"
+    },
+    "reconcile": {
+      "title": "تسوية",
+      "subtitle": "مطابقة بنود المدين والدائن (AR/AP)"
+    },
+    "cheatSheet": {
+      "title": "مرجع المحاسبة",
+      "subtitle": "أنماط القيد المزدوج (Odoo) في هذا النظام"
+    },
+    "reportsHub": {
+      "title": "التقارير المالية",
+      "subtitle": "تقارير Odoo 19 — القوائم والتدقيق والشركاء والإدارة"
+    },
+    "balanceSheet": {
+      "title": "الميزانية العمومية",
+      "subtitle": "الأصول = الخصوم + حقوق الملكية"
+    },
+    "profitLoss": {
+      "title": "الأرباح والخسائر",
+      "subtitle": "الإيرادات ناقص المصروفات من القيود المرحّلة"
+    },
+    "cashFlow": {
+      "title": "قائمة التدفقات النقدية",
+      "subtitle": "التشغيل والاستثمار والتمويل"
+    },
+    "executiveSummary": {
+      "title": "الملخص التنفيذي",
+      "subtitle": "مؤشرات السيولة والربحية والمركز المالي"
+    },
+    "trialBalance": {
+      "title": "ميزان المراجعة",
+      "subtitle": "إجمالي المدين والدائن لكل حساب"
+    },
+    "generalLedger": {
+      "title": "دفتر الأستاذ",
+      "subtitle": "بنود اليومية مع الرصيد الجاري"
+    },
+    "journalAudit": {
+      "title": "مراجعة اليومية",
+      "subtitle": "القيود المرحّلة حسب دفتر اليومية"
+    },
+    "partnerLedger": {
+      "title": "دفتر الشريك",
+      "subtitle": "بنود اليومية حسب الشريك"
+    },
+    "agedReceivable": {
+      "title": "أعمار الذمم المدينة",
+      "subtitle": "المستندات المفتوحة حسب فترات التقادم"
+    },
+    "agedPayable": {
+      "title": "أعمار الذمم الدائنة",
+      "subtitle": "فواتير الموردين المفتوحة حسب فترات التقادم"
+    },
+    "taxReturn": {
+      "title": "الإقرار الضريبي (VAT)",
+      "subtitle": "أرصدة ضريبة المستحق والمدفوع"
+    },
+    "analyticReport": {
+      "title": "التقرير التحليلي",
+      "subtitle": "المبالغ حسب الحساب التحليلي"
+    },
+    "deferredRevenue": {
+      "title": "الإيرادات المؤجلة",
+      "subtitle": "جداول الاعتراف بالإيراد"
+    },
+    "deferredExpense": {
+      "title": "المصروفات المؤجلة",
+      "subtitle": "جداول الاعتراف بالمصروف"
+    },
+    "depreciationSchedule": {
+      "title": "جدول الإهلاك",
+      "subtitle": "الأصول الثابتة وقيمتها الدفترية"
+    },
+    "invoiceAnalysis": {
+      "title": "تحليل الفواتير",
+      "subtitle": "تجميعات فواتير العملاء والموردين"
+    },
+    "auditTrail": {
+      "title": "مسار التدقيق",
+      "subtitle": "أحداث التدقيق الأخيرة"
+    },
+    "budgetVsActual": {
+      "title": "الموازنة مقابل الفعلي",
+      "subtitle": "المخطط مقابل النشاط المرحّل في فترة الموازنة",
+      "noBudget": "لا توجد موازنة. أنشئ واحدة من صفحة الموازنات."
+    },
+    "bankReconciliation": {
+      "title": "تسوية البنك",
+      "subtitle": "استيراد كشوف الحساب ومطابقة بنود اليومية"
+    },
+    "payments": {
+      "title": "المدفوعات",
+      "subtitleInbound": "مقبوضات العملاء",
+      "subtitleOutbound": "مدفوعات الموردين",
+      "subtitleAll": "مقبوضات العملاء ومدفوعات الموردين"
+    },
+    "batchPayments": {
+      "title": "المدفوعات المجمعة",
+      "subtitle": "تجميع مدفوعات العملاء/الموردين"
+    },
+    "transfers": {
+      "title": "تحويلات تلقائية",
+      "subtitle": "نقل المبالغ بين الحسابات"
+    },
+    "assets": {
+      "title": "الأصول",
+      "subtitle": "الأصول الثابتة والإهلاك"
+    },
+    "budgets": {
+      "title": "الموازنات",
+      "subtitle": "المبالغ المخططة حسب الحساب",
+      "newBudget": "موازنة جديدة",
+      "editBudget": "تعديل الموازنة",
+      "budgetLine": "بند الموازنة",
+      "noBudgets": "لا توجد موازنات بعد."
+    },
+    "analyticAccounts": {
+      "title": "الحسابات التحليلية",
+      "subtitle": "مراكز التكلفة والمشاريع"
+    },
+    "analyticItems": {
+      "title": "البنود التحليلية",
+      "subtitle": "التوزيع التحليلي على بنود اليومية"
+    },
+    "deferred": {
+      "title": "إيرادات/مصروفات مؤجلة",
+      "subtitle": "جداول الاعتراف"
+    },
+    "yearEnd": {
+      "title": "إغلاق نهاية السنة",
+      "subtitle": "إقفال الأرباح والخسائر إلى الأرباح المحتجزة"
+    },
+    "fiscalPeriods": {
+      "title": "الفترات المحاسبية",
+      "subtitle": "إعدادات السنة المالية وإغلاق الفترات الشهرية"
+    },
+    "lockDates": {
+      "title": "تواريخ الإقفال",
+      "subtitle": "منع الترحيل في أو قبل التواريخ المقفلة"
+    },
+    "settingsCompany": {
+      "title": "بيانات الشركة",
+      "subtitle": "البيانات المعروضة على الفواتير والمستندات",
+      "localizationTitle": "التوطين الضريبي",
+      "localizationHint": "ثبّت حزمة الدولة قبل ترحيل القيود. السعودية تضبط الريال وضريبة 15% والمراكز الضريبية.",
+      "package": "الحزمة",
+      "currency": "عملة الشركة",
+      "applyPackage": "تطبيق الحزمة",
+      "applying": "جاري التطبيق...",
+      "companyName": "اسم الشركة",
+      "street": "الشارع",
+      "district": "الحي",
+      "buildingNumber": "رقم المبنى",
+      "plotId": "رقم القطعة",
+      "city": "المدينة",
+      "zip": "الرمز البريدي",
+      "country": "الدولة",
+      "vat": "الرقم الضريبي",
+      "crn": "السجل التجاري",
+      "idScheme": "مخطط الهوية",
+      "phone": "الهاتف",
+      "email": "البريد الإلكتروني",
+      "website": "الموقع",
+      "save": "حفظ بيانات الشركة",
+      "saving": "جاري الحفظ..."
+    },
+    "settingsDocumentLayout": {
+      "title": "تخطيط المستندات",
+      "subtitle": "تخصيص الفاتورة: الشعار، اللون، التذييل والشروط"
+    },
+    "dangerZone": {
+      "title": "إعادة تعيين بيانات الاختبار",
+      "subtitle": "حذف بيانات ERP لبيئة اختبار نظيفة. للمسؤول فقط.",
+      "subtitleUnavailable": "إعادة التعيين غير متاحة",
+      "subtitleAdminOnly": "المستخدمون بدور ADMIN فقط يمكنهم حذف بيانات الاختبار."
+    },
+    "settings": {
+      "title": "الإعدادات",
+      "subtitle": "إعدادات الشركة والتفضيلات"
+    }
+  },
+  "settingsSections": {
+    "getStarted": "البدء",
+    "invoicing": "الفوترة",
+    "bank": "البنك",
+    "onlinePayment": "الدفع الإلكتروني",
+    "analyticAccounting": "المحاسبة التحليلية"
+  },
+  "search": {
+    "placeholder": "بحث…",
+    "filters": "عوامل التصفية",
+    "groupBy": "تجميع حسب",
+    "addFilter": "إضافة عامل",
+    "clearFilters": "مسح عوامل التصفية"
+  }
+}

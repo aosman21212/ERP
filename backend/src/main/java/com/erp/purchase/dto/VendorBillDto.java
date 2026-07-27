@@ -1,0 +1,39 @@
+package com.erp.purchase.dto;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+import java.util.List;
+
+public record VendorBillDto(
+        Long id,
+        String name,
+        Long purchaseOrderId,
+        Long partnerId,
+        String partnerName,
+        LocalDate billDate,
+        LocalDate dueDate,
+        String narration,
+        String vendorReference,
+        String recipientBank,
+        String paymentReference,
+        LocalDate deliveryDate,
+        String companyName,
+        Long fiscalPositionId,
+        String fiscalPositionName,
+        String paymentMethod,
+        String autoPost,
+        Boolean reviewed,
+        String state,
+        BigDecimal amountUntaxed,
+        BigDecimal amountTax,
+        BigDecimal amountTotal,
+        Long journalEntryId,
+        String documentType,
+        Long reversedBillId,
+        String reversedBillName,
+        Long paymentTermId,
+        String paymentTermName,
+        Long currencyId,
+        String currencyCode,
+        List<PurchaseLineDto> lines
+) {}
